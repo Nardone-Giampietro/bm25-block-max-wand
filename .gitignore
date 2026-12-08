@@ -1,0 +1,12 @@
+.DS_Store
+.idea/
+.ipynb_checkpoints/
+.venv/
+__pycache__/
+/collection.tar.gz
+/collection.tsv
+/msmarco-test2019-queries.tsv.gz
+/msmarco-test2019-queries.tsv
+/2019qrels-pass.txt
+/tfidf_testrun.txt
+/bmw_testrun.txt
